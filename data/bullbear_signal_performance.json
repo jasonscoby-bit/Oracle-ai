@@ -11885,5 +11885,25 @@
         "maxPriceSkewSeconds": 300
       }
     }
+  },
+  {
+    "id": "BTC:2026-11-28T21:55:27.828Z",
+    "timestamp": "2026-11-28T21:55:27.828Z",
+    "coin": "BTC",
+    "priceAtSignal": 59219.075951844876,
+    "direction": "Slightly Bearish",
+    "confidence": "Low",
+    "bullBearScore": 44,
+    "componentScores": {
+      "momentum": 46.407214300996,
+      "volume": 40,
+      "shortTerm": 49.70836103576,
+      "mediumTerm": 46.358309839454,
+      "longTerm": 24.958618373938,
+      "volatility": 60,
+      "marketDirection": 48.275862068965516
+    },
+    "eligibleAt": "2026-11-28T22:55:27.828Z",
+    "status": "pending"
   }
 ]
