@@ -24538,5 +24538,80 @@
         "accuracy": 0
       }
     }
+  },
+  {
+    "schemaVersion": 2,
+    "timestamp": "2026-12-04T22:28:12.919Z",
+    "totalSignals": 377,
+    "status": {
+      "pending": 0,
+      "complete": 377,
+      "unavailable": 0
+    },
+    "overall": {
+      "total": 350,
+      "correct": 218,
+      "incorrect": 132,
+      "accuracy": 62.29
+    },
+    "directional": {
+      "total": 101,
+      "correct": 56,
+      "incorrect": 45,
+      "accuracy": 55.45
+    },
+    "neutral": {
+      "total": 249,
+      "correct": 162,
+      "incorrect": 87,
+      "accuracy": 65.06
+    },
+    "excludedFlat": 27,
+    "byDirection": {
+      "Bearish": {
+        "total": 5,
+        "correct": 2,
+        "incorrect": 3,
+        "accuracy": 40
+      },
+      "Neutral": {
+        "total": 249,
+        "correct": 162,
+        "incorrect": 87,
+        "accuracy": 65.06
+      },
+      "Slightly Bearish": {
+        "total": 72,
+        "correct": 43,
+        "incorrect": 29,
+        "accuracy": 59.72
+      },
+      "Slightly Bullish": {
+        "total": 24,
+        "correct": 11,
+        "incorrect": 13,
+        "accuracy": 45.83
+      }
+    },
+    "byConfidence": {
+      "Low": {
+        "total": 329,
+        "correct": 209,
+        "incorrect": 120,
+        "accuracy": 63.53
+      },
+      "Medium": {
+        "total": 20,
+        "correct": 9,
+        "incorrect": 11,
+        "accuracy": 45
+      },
+      "High": {
+        "total": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "accuracy": 0
+      }
+    }
   }
 ]
