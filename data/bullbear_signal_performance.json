@@ -13238,5 +13238,71 @@
         "maxPriceSkewSeconds": 300
       }
     }
+  },
+  {
+    "id": "BTC:2026-12-17T23:58:54.090Z",
+    "timestamp": "2026-12-17T23:58:54.090Z",
+    "coin": "BTC",
+    "priceAtSignal": 44723.30555084311,
+    "direction": "Slightly Bearish",
+    "confidence": "Low",
+    "bullBearScore": 42,
+    "componentScores": {
+      "momentum": 56.556967530216,
+      "volume": 60,
+      "shortTerm": 37.459797426776,
+      "mediumTerm": 40.72852394486,
+      "longTerm": 18.906816023157,
+      "volatility": 60,
+      "marketDirection": 44.827586206896555
+    },
+    "eligibleAt": "2026-12-18T00:58:54.090Z",
+    "status": "complete",
+    "oneHour": {
+      "targetTimestamp": "2026-12-18T00:58:54.090Z",
+      "actualTimestamp": "2026-12-18T00:55:00.000Z",
+      "skewSeconds": 234.09,
+      "price": 45120.1424131052,
+      "priceChangePercent": 0.887315589432326,
+      "result": "incorrect",
+      "policy": {
+        "directionalThresholdPercent": 0.1,
+        "neutralThresholdPercent": 0.25,
+        "maxPriceSkewSeconds": 300
+      }
+    }
+  },
+  {
+    "id": "BTC:2026-12-18T03:54:06.365Z",
+    "timestamp": "2026-12-18T03:54:06.365Z",
+    "coin": "BTC",
+    "priceAtSignal": 44681.25325488983,
+    "direction": "Slightly Bearish",
+    "confidence": "Low",
+    "bullBearScore": 42,
+    "componentScores": {
+      "momentum": 46.840173429068,
+      "volume": 50,
+      "shortTerm": 53.223867530138,
+      "mediumTerm": 42.073051732512,
+      "longTerm": 19.301621154476,
+      "volatility": 60,
+      "marketDirection": 41.37931034482759
+    },
+    "eligibleAt": "2026-12-18T04:54:06.365Z",
+    "status": "complete",
+    "oneHour": {
+      "targetTimestamp": "2026-12-18T04:54:06.365Z",
+      "actualTimestamp": "2026-12-18T04:50:00.000Z",
+      "skewSeconds": 246.365,
+      "price": 44530.599614507235,
+      "priceChangePercent": -0.33717416009612156,
+      "result": "correct",
+      "policy": {
+        "directionalThresholdPercent": 0.1,
+        "neutralThresholdPercent": 0.25,
+        "maxPriceSkewSeconds": 300
+      }
+    }
   }
 ]
