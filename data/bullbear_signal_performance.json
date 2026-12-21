@@ -13799,5 +13799,38 @@
         "maxPriceSkewSeconds": 300
       }
     }
+  },
+  {
+    "id": "BTC:2026-12-21T06:32:32.627Z",
+    "timestamp": "2026-12-21T06:32:32.627Z",
+    "coin": "BTC",
+    "priceAtSignal": 45994.89013162053,
+    "direction": "Neutral",
+    "confidence": "Low",
+    "bullBearScore": 45,
+    "componentScores": {
+      "momentum": 44.45327480116,
+      "volume": 40,
+      "shortTerm": 55.731000193676,
+      "mediumTerm": 43.643277452519996,
+      "longTerm": 32.023794476210995,
+      "volatility": 55,
+      "marketDirection": 51.724137931034484
+    },
+    "eligibleAt": "2026-12-21T07:32:32.627Z",
+    "status": "complete",
+    "oneHour": {
+      "targetTimestamp": "2026-12-21T07:32:32.627Z",
+      "actualTimestamp": "2026-12-21T07:30:00.000Z",
+      "skewSeconds": 152.627,
+      "price": 45972.93483260773,
+      "priceChangePercent": -0.047734213409297184,
+      "result": "correct",
+      "policy": {
+        "directionalThresholdPercent": 0.1,
+        "neutralThresholdPercent": 0.25,
+        "maxPriceSkewSeconds": 300
+      }
+    }
   }
 ]
