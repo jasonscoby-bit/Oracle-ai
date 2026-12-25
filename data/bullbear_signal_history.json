@@ -22851,5 +22851,57 @@
       }
     },
     "lastUpdated": "2026-12-25T09:36:05.000Z"
+  },
+  {
+    "timestamp": "2026-12-25T16:54:50.157Z",
+    "coin": "BTC",
+    "name": "Bitcoin",
+    "price": 49408.36727088363,
+    "bullBearScore": 50,
+    "direction": "Neutral",
+    "confidence": "Low",
+    "componentScores": {
+      "momentum": 46.756481437768,
+      "volume": 45,
+      "shortTerm": 51.261299633372,
+      "mediumTerm": 66.93944133610199,
+      "longTerm": 34.856894345450996,
+      "volatility": 55,
+      "marketDirection": 44.827586206896555
+    },
+    "factors": [
+      "Negative 24h price momentum",
+      "Positive short-term trend",
+      "Positive 7-day trend",
+      "Negative 30-day trend",
+      "Below-average trading volume",
+      "Elevated market volatility"
+    ],
+    "marketCap": 994585142344.5087,
+    "volume24h": 31330102870.207832,
+    "change1h": 0.210216605562,
+    "change24h": -0.810879640558,
+    "change7d": 8.469720668051,
+    "change30d": -15.143105654549,
+    "historicalVolumeRatio": 0.6499926709995042,
+    "dailyVolatility": 0.0456719701403164,
+    "annualizedVolatility": 0.8725617643592645,
+    "positiveDays": 13,
+    "negativeDays": 16,
+    "positiveRatio": 0.4482758620689655,
+    "calibration": {
+      "volatility": {
+        "volatilityPercentile": 54.166666666666664,
+        "volatilityScore": 55
+      },
+      "volume": {
+        "volumePercentile": 27.586206896551722,
+        "volumeScore": 45
+      },
+      "trend": {
+        "trendScore": 44.827586206896555
+      }
+    },
+    "lastUpdated": "2026-12-25T16:54:05.000Z"
   }
 ]
